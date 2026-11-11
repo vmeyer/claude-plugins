@@ -55,16 +55,16 @@ Design PowerPoint slides or whole decks as native, editable shapes, with or with
 
 [View on GitHub](https://github.com/vmeyer/powerpoint-skills)
 
-### party-mode
+### roundtable
 
 Round-table of distinct personas (customer, architecture, security, engineering excellence, pragmatism, operations, testing and more), each backed by its own subagent, woven into one conversation. Named rooms for architecture, code review, go-live and decisions; optional per-project memory.
 
 **Install:**
 ```
-/plugin install party-mode@vmeyer-plugins
+/plugin install roundtable@vmeyer-plugins
 ```
 
 **Skills:**
-- `/party-mode:party-mode` — Start a round-table in a named room or with a hand-picked cast
+- `/roundtable:roundtable` — Start a round-table in a named room or with a hand-picked cast
 
-[View on GitHub](https://github.com/vmeyer/party-mode)
+[View on GitHub](https://github.com/vmeyer/roundtable)

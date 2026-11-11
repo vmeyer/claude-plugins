@@ -59,20 +59,20 @@
       "category": "design"
     },
     {
-      "name": "party-mode",
+      "name": "roundtable",
       "source": {
         "source": "url",
-        "url": "https://github.com/vmeyer/party-mode.git"
+        "url": "https://github.com/vmeyer/roundtable.git"
       },
       "description": "Round-table of distinct personas — customer, architecture, security, engineering excellence, pragmatism, operations, testing and more — each backed by its own subagent, woven into one lively conversation. Named rooms for reviews, releases and decisions; optional per-project memory.",
-      "version": "0.1.2",
+      "version": "0.2.0",
       "author": {
         "name": "Volker Meyer"
       },
-      "homepage": "https://github.com/vmeyer/party-mode",
-      "repository": "https://github.com/vmeyer/party-mode",
+      "homepage": "https://github.com/vmeyer/roundtable",
+      "repository": "https://github.com/vmeyer/roundtable",
       "license": "MIT",
-      "keywords": ["party-mode", "personas", "round-table", "multi-agent", "review", "decision"],
+      "keywords": ["roundtable", "personas", "round-table", "multi-agent", "review", "decision"],
       "category": "productivity"
     }
   ]
