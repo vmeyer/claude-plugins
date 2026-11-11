@@ -57,6 +57,23 @@
       "license": "MIT",
       "keywords": ["powerpoint", "pptx", "slides", "presentations", "storyline", "master"],
       "category": "design"
+    },
+    {
+      "name": "party-mode",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/vmeyer/party-mode.git"
+      },
+      "description": "Round-table of distinct personas — customer, architecture, security, engineering excellence, pragmatism, operations, testing and more — each backed by its own subagent, woven into one lively conversation. Named rooms for reviews, releases and decisions; optional per-project memory.",
+      "version": "0.1.0",
+      "author": {
+        "name": "Volker Meyer"
+      },
+      "homepage": "https://github.com/vmeyer/party-mode",
+      "repository": "https://github.com/vmeyer/party-mode",
+      "license": "MIT",
+      "keywords": ["party-mode", "personas", "round-table", "multi-agent", "review", "decision"],
+      "category": "productivity"
     }
   ]
 }
