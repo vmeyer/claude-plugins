@@ -4,26 +4,9 @@
     "name": "Volker Meyer"
   },
   "metadata": {
-    "description": "Claude Code plugins by Volker Meyer — research tools and AI workflow utilities"
+    "description": "Claude Code plugins by Volker Meyer — diagrams and AI workflow utilities"
   },
   "plugins": [
-    {
-      "name": "research-toolkit",
-      "source": {
-        "source": "url",
-        "url": "https://github.com/vmeyer/research-toolkit.git"
-      },
-      "description": "Multi-agent, evidence-grade research pipeline with parallel web research, triangulation, and a machine-readable evidence contract (claims + sources). Two dials — depth and assurance — add an optional blocking evidence gate, rework loop, and final critic; runs are persisted and resumable. Includes a research dashboard for aggregating results.",
-      "version": "3.1.0",
-      "author": {
-        "name": "Volker Meyer"
-      },
-      "homepage": "https://github.com/vmeyer/research-toolkit",
-      "repository": "https://github.com/vmeyer/research-toolkit",
-      "license": "MIT",
-      "keywords": ["research", "web-search", "multi-agent", "report-generation", "dashboard", "evidence", "citations"],
-      "category": "research"
-    },
     {
       "name": "diagram-skills",
       "source": {
@@ -39,23 +22,6 @@
       "repository": "https://github.com/vmeyer/diagram-skills",
       "license": "MIT",
       "keywords": ["diagrams", "excalidraw", "html", "visualization", "dark-mode"],
-      "category": "design"
-    },
-    {
-      "name": "powerpoint-skills",
-      "source": {
-        "source": "url",
-        "url": "https://github.com/vmeyer/powerpoint-skills.git"
-      },
-      "description": "Design PowerPoint slides or whole decks as native, editable shapes, with or without your master: built in a working copy, checked and rendered to PNG before you see it, and refined from your feedback.",
-      "version": "1.1.0",
-      "author": {
-        "name": "Volker Meyer"
-      },
-      "homepage": "https://github.com/vmeyer/powerpoint-skills",
-      "repository": "https://github.com/vmeyer/powerpoint-skills",
-      "license": "MIT",
-      "keywords": ["powerpoint", "pptx", "slides", "presentations", "storyline", "master"],
       "category": "design"
     },
     {
