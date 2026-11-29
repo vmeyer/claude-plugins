@@ -10,6 +10,20 @@ Claude Code plugin marketplace by Volker Meyer.
 
 ## Available Plugins
 
+### core-skills
+
+Foundational skills for everyday agent work, starting with a guided workflow for building and testing skills. Requires skill-creator and writing-for-agents (see the plugin README).
+
+**Install:**
+```
+/plugin install core-skills@vmeyer-plugins
+```
+
+**Skills:**
+- `/core-skills:building-skills` — Build or rework a skill: interview, baseline without the skill, write, test, prune, measure triggering
+
+[View on GitHub](https://github.com/vmeyer/core-skills)
+
 ### diagram-skills
 
 Create beautiful dark-mode diagrams as Excalidraw JSON or HTML/CSS. Visual argument diagrams with hand-drawn aesthetics, automatic PNG rendering, and shared brand palette.

@@ -40,6 +40,23 @@
       "license": "MIT",
       "keywords": ["roundtable", "personas", "round-table", "multi-agent", "review", "decision"],
       "category": "productivity"
+    },
+    {
+      "name": "core-skills",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/vmeyer/core-skills.git"
+      },
+      "description": "Foundational skills for everyday agent work, starting with a guided workflow for building and testing skills.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Volker Meyer"
+      },
+      "homepage": "https://github.com/vmeyer/core-skills",
+      "repository": "https://github.com/vmeyer/core-skills",
+      "license": "MIT",
+      "keywords": ["skills", "skill-authoring", "evals", "writing-for-agents"],
+      "category": "productivity"
     }
   ]
 }
